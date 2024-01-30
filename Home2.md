@@ -1,1 +1,1 @@
-# Para hacer contact entre 2 pages (escriba aqui)
+# Para hacer contact entre 2 pages ([escriba aqui](Home))
